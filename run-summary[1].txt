@@ -1,0 +1,6 @@
+Example run: python src/simulator.py --generate 24
+Input records: 160
+Additional synthetic records: 24
+Output records: 184
+Records with missing required values in this supplied + generated output: 0
+The missing-value flag is demonstrated separately by the T02 synthetic validation test.

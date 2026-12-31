@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid record accepted; missing flag is False,Valid record accepted; missing flag is False,PASS,validation/test_simulator.py::test_normal_record_is_accepted
+T02,Missing or empty input,Blank watts is flagged; missing_fields contains watts,has_missing_values=True; missing_fields=watts,PASS,validation/test_simulator.py::test_missing_watts_is_flagged
+T03,Constraint violation,Negative watts is rejected with a validation error,ValueError: watts must not be negative,PASS,validation/test_simulator.py::test_invalid_negative_watts_is_rejected
